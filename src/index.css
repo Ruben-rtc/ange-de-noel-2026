@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --canvas-white: #ffffff;
+    --canvas-mist: #f6f8fb;
+    --ink: #0e1217;
+    --ink-soft: #4e5865;
+    --ink-muted: #8a94a2;
+    --rule: #e6ebf0;
+    --rule-strong: #cdd6e0;
+  }
+
+  html {
+    background-color: var(--canvas-white);
+    color: var(--ink);
+    font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: var(--canvas-white);
+    color: var(--ink);
+    min-height: 100svh;
+    overflow-x: hidden;
+  }
+}
+
+.font-display-grotesk {
+  font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif;
+  letter-spacing: -0.03em;
+}
+
+.font-label {
+  font-family: 'Inter', 'Plus Jakarta Sans', -apple-system, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Lavis prismatique très doux sur blanc glacé (inspiré des images de référence) */
+.glacial-prism-wash {
+  background:
+    radial-gradient(circle at 18% 20%, rgba(147, 197, 253, 0.25) 0%, transparent 52%),
+    radial-gradient(circle at 82% 28%, rgba(196, 181, 253, 0.2) 0%, transparent 48%),
+    radial-gradient(circle at 52% 90%, rgba(253, 186, 116, 0.22) 0%, transparent 52%),
+    #f6f8fb;
+}
+
+/* Micro coins architecturaux (référence xalted / Dalibor Pajic) */
+.corner-mark {
+  position: relative;
+}
+.corner-mark::before,
+.corner-mark::after {
+  content: '';
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  pointer-events: none;
+  border-color: rgba(14, 18, 23, 0.28);
+}
+.corner-mark::before {
+  top: 0;
+  left: 0;
+  border-top: 1px solid;
+  border-left: 1px solid;
+}
+.corner-mark::after {
+  right: 0;
+  bottom: 0;
+  border-right: 1px solid;
+  border-bottom: 1px solid;
+}
