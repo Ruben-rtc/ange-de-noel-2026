@@ -322,7 +322,7 @@ export function AngelAtelierSection({
 
                   {!isMasked && (
                     <p className="mt-3 text-[13px] font-medium text-[#5B6472]">
-                      {assignedAngelConfig.role} · {GIFT_BUDGET.label}
+                      Budget · {GIFT_BUDGET.label}
                     </p>
                   )}
                 </motion.div>

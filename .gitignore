@@ -5,3 +5,4 @@ dist
 .firebase
 firebase-debug.log
 *.log
+CODES_PIN_PRIVES.txt
