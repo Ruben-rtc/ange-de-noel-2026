@@ -115,8 +115,9 @@ export function HeroStoryStage({ onStartJourney }: HeroStoryStageProps) {
     >
       <div
         ref={videoWrapRef}
-        className="relative h-full w-full overflow-hidden bg-[#060B12] will-change-transform"
+        className="relative flex h-full w-full items-center justify-center overflow-hidden bg-[#04070D]"
       >
+        {/* Sur desktop large, garde la vidéo 1080x1920 nette sans la zoomer à l'excès ; plein écran natif sur mobile */}
         <video
           ref={videoRef}
           src="/videos/hero-aurora-user.mp4"
@@ -125,11 +126,12 @@ export function HeroStoryStage({ onStartJourney }: HeroStoryStageProps) {
           loop
           playsInline
           preload="auto"
-          className="h-full w-full object-cover object-center"
+          className="h-full w-full object-cover object-center [image-rendering:auto] sm:max-w-[540px]"
+          style={{ filter: 'contrast(1.04) saturate(1.06)' }}
         />
 
-        {/* Léger voile uniquement pour garder le texte blanc net sur les aurores */}
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/22 via-black/8 to-black/38" />
+        {/* Fondu très subtil uniquement en haut et en bas pour la lisibilité du texte sans voiler les aurores */}
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/32" />
 
         {/* Contenu ultra minimaliste */}
         <div
