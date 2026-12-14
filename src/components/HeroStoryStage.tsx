@@ -147,11 +147,11 @@ export function HeroStoryStage({ onStartJourney }: HeroStoryStageProps) {
               Les Anges de <span className="font-bold">Noël.</span>
             </h1>
 
-            <p className="hero-stagger mt-4 text-[13px] font-normal text-white/78">
+            <p className="hero-stagger mt-5 max-w-[320px] text-[16px] leading-relaxed font-medium text-white/90 sm:text-[18px]">
               {FAMILY_MEMBERS.map((m) => m.name).join(' · ')}
             </p>
 
-            <p className="hero-stagger mt-2 text-[12px] font-medium text-white/65">
+            <p className="hero-stagger mt-2.5 text-[13px] font-medium text-white/75">
               {GIFT_BUDGET.label}
             </p>
 

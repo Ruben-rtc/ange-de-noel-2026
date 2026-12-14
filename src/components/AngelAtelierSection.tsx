@@ -163,7 +163,7 @@ export function AngelAtelierSection({
                       key={member.id}
                       type="button"
                       onClick={() => handleSelectMember(member.id)}
-                      className={`flex items-center justify-center rounded-2xl border py-3.5 text-[14px] font-medium transition-all duration-150 active:scale-95 ${
+                      className={`flex items-center justify-center rounded-2xl border py-4 text-[16px] font-semibold transition-all duration-150 active:scale-95 ${
                         isPicked
                           ? 'border-[#0E1217] bg-[#0E1217] text-white'
                           : 'border-[#E6EBF0] bg-white text-[#0E1217] hover:border-[#0E1217]/40 hover:bg-[#F7F9FC]'
