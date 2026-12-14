@@ -120,7 +120,7 @@ export function HeroStoryStage({ onStartJourney }: HeroStoryStageProps) {
         {/* Sur desktop large, garde la vidéo 1080x1920 nette sans la zoomer à l'excès ; plein écran natif sur mobile */}
         <video
           ref={videoRef}
-          src="/videos/hero-aurora-user.mp4"
+          src={`${import.meta.env.BASE_URL}videos/hero-aurora-user.mp4`}
           autoPlay
           muted
           loop
