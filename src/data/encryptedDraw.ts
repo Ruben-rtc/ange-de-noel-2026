@@ -6,36 +6,36 @@ export interface EncryptedVaultEntry {
   cipherHex: string;
 }
 
-// Tirage officiel 2026 chiffré par code PIN (couples exclus, Kateryna != Falco, Riemer & Dineke préservés)
+// Tirage officiel 2026 v2 chiffré par code PIN (Kateryna -> Ruben, Riemer <-> Dineke exclus, Ruben != Kateryna)
 export const ENCRYPTED_DRAW_2026: Record<MemberId, EncryptedVaultEntry> = {
   "ruben": {
-    "salt": "6be312cc1bb80929",
-    "pinCheck": "e4b12e3ae4f360ee",
-    "cipherHex": "a558517eeab0ad909014a9"
+    "salt": "5a2b02311db8e770",
+    "pinCheck": "a0090c90009c356e",
+    "cipherHex": "12ebbd516789594fcf1596"
   },
   "kateryna": {
-    "salt": "8d3aff93fb6df4a3",
-    "pinCheck": "967581e3da78d87b",
-    "cipherHex": "5da82b23d57aa321354e00"
+    "salt": "fc91eb9024456b9d",
+    "pinCheck": "7f096973b11708c4",
+    "cipherHex": "c44b550478ab39b98cbf"
   },
   "riemer": {
-    "salt": "7108fe07dd448413",
-    "pinCheck": "dbf493c6d53459a1",
-    "cipherHex": "549f2144554681aa180d"
+    "salt": "b36afc492df6865c",
+    "pinCheck": "4ad528e50c2d73ed",
+    "cipherHex": "7646ce04a16fcec46fd6"
   },
   "dineke": {
-    "salt": "0a9eb4c495cf2bce",
-    "pinCheck": "41ca42f44d74a355",
-    "cipherHex": "1aa5e9f54fac2585b568"
+    "salt": "fed7d3e7acab3c0e",
+    "pinCheck": "39ede6eafdb353c4",
+    "cipherHex": "319e6e11d7847df3b217"
   },
   "falco": {
-    "salt": "a59ffffdbd0112dd",
-    "pinCheck": "6844fd67a733ac66",
-    "cipherHex": "901a7f6bd263d2a50d2b338175"
+    "salt": "abc36d5efc5d4e49",
+    "pinCheck": "dbd5cea9902b8145",
+    "cipherHex": "b620c92532a0df4acc1e52b00c"
   },
   "linde": {
-    "salt": "a48eec70a38248b8",
-    "pinCheck": "10c3f97ba751596c",
-    "cipherHex": "616b0a59d6f73ee1537d"
+    "salt": "b5e35fe9063ad652",
+    "pinCheck": "ba7e709a92254056",
+    "cipherHex": "1a6dfdaa37753d42c4c26b"
   }
 };
